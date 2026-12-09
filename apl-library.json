@@ -1,20 +1,20 @@
 {
-  "name": "distinctipy",
-  "package": "distinctipy",
-  "version": "1.0.0",
-  "title": "مكتبة distinctipy — مكتبة distinctipy للغة APL للغة APL",
-  "description": "مكتبة distinctipy للغة APL. كلمات عربية للغة APL تلف حزمة distinctipy.",
-  "entry": "distinctipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "distinctipy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "distinctipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-distinctipy"
+ "name": "distinctipy",
+ "package": "distinctipy",
+ "version": "1.0.0",
+ "title": "مكتبة distinctipy للغة APL",
+ "description": "مكتبة distinctipy للغة APL. كلمات عربية للغة APL تلف حزمة distinctipy.",
+ "entry": "distinctipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "distinctipy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "distinctipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-distinctipy"
 }
