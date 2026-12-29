@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة distinctipy للغة APL
 
 مكتبة distinctipy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `distinctipy`.
